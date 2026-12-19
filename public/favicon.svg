@@ -1,15 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none">
   <defs>
-    <linearGradient id="fav-flow" x1="4" y1="4" x2="40" y2="40" gradientUnits="userSpaceOnUse">
-      <stop stopColor="#0D9488" />
-      <stop offset="0.5" stopColor="#0284C7" />
-      <stop offset="1" stopColor="#0369A1" />
+    <linearGradient id="rivulyn-fav-bg" x1="2" y1="2" x2="42" y2="42" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0284C7" />
+      <stop offset="1" stop-color="#0369A1" />
     </linearGradient>
   </defs>
-  <rect width="44" height="44" rx="10" fill="#0284C7" />
-  <polygon points="22,5 37,13.5 37,30.5 22,39 7,30.5 7,13.5" stroke="#BAE6FD" stroke-width="1.2" stroke-dasharray="2 2" fill="none" opacity="0.6" />
-  <path d="M10 22 C14 14, 22 14, 22 22 C22 30, 30 30, 34 22" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
-  <line x1="22" y1="8" x2="22" y2="36" stroke="#BAE6FD" stroke-width="2" stroke-linecap="round" opacity="0.9" />
-  <circle cx="22" cy="22" r="3.5" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" />
-  <circle cx="22" cy="22" r="1.5" fill="#0284C7" />
+  <rect width="44" height="44" rx="10" fill="url(#rivulyn-fav-bg)" />
+  <rect x="4" y="4" width="36" height="36" rx="8" stroke="#BAE6FD" stroke-opacity="0.35" stroke-width="1.2" />
+  <path
+    d="M13.5 33V11H24A6.25 6.25 0 0 1 24 23.5H13.5"
+    stroke="#FFFFFF"
+    stroke-width="3.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M20.5 23.5C24.8 23.5 25.8 29.5 30.5 33"
+    stroke="#5EEAD4"
+    stroke-width="3.6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M17.8 17.25Q19.9 15.65 22 17.25T26.2 17.25"
+    stroke="#BAE6FD"
+    stroke-width="1.8"
+    stroke-linecap="round"
+  />
+  <circle cx="20.5" cy="23.5" r="2.7" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8" />
 </svg>

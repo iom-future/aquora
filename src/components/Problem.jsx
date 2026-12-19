@@ -83,7 +83,7 @@ export default function Problem() {
           </p>
           <div className="mt-4 flex items-center justify-center gap-2 text-xs font-mono text-[#0369A1] font-semibold">
             <span className="w-1.5 h-1.5 rounded-full bg-[#0284C7]" />
-            <span>Aquora Engineering Architectural Principle</span>
+            <span>Rivulyn Engineering Architectural Principle</span>
           </div>
         </div>
       </div>

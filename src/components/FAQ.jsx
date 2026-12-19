@@ -33,7 +33,7 @@ export default function FAQ() {
           </h2>
 
           <p className="text-base sm:text-lg text-[#475569] leading-relaxed max-w-2xl mx-auto">
-            Everything you need to know about Aquora's platform architecture, sensor requirements, telemetry scopes, and pilot deployments.
+            Everything you need to know about Rivulyn's platform architecture, sensor requirements, telemetry scopes, and pilot deployments.
           </p>
 
           {/* Quick Search Bar */}

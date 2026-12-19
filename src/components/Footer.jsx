@@ -30,7 +30,7 @@ export default function Footer() {
                 scrollToTop();
               }}
               className="inline-block focus:outline-none"
-              aria-label="Aquora Home"
+              aria-label="Rivulyn Home"
             >
               <AquoraLogo className="h-9" />
             </a>

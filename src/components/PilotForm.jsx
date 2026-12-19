@@ -64,7 +64,7 @@ export default function PilotForm() {
     setIsSubmitting(true);
 
     setTimeout(() => {
-      const generatedId = `AQ-PILOT-${Math.floor(1000 + Math.random() * 9000)}`;
+      const generatedId = `RV-PILOT-${Math.floor(1000 + Math.random() * 9000)}`;
       setSubmissionId(generatedId);
       setIsSubmitting(false);
       setIsSubmitted(true);
@@ -131,7 +131,7 @@ export default function PilotForm() {
                   Submission ID: {submissionId}
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] font-['Manrope']">
-                  Thank You for Your Interest in Aquora
+                  Thank You for Your Interest in Rivulyn
                 </h3>
                 <p className="text-base text-[#475569] max-w-lg mx-auto leading-relaxed">
                   Your submission has been received. We'll be in touch to explore how we can work together to bring intelligence to your water infrastructure.

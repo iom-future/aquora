@@ -19,7 +19,7 @@ export default function HeroDashboardMockup() {
         <div className="flex items-center gap-2 sm:gap-3 flex-wrap">
           <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-sky-50 border border-sky-200">
             <span className="w-2 h-2 rounded-full bg-[#0D9488] animate-pulse" />
-            <span className="text-xs font-mono font-semibold text-[#0F172A] tracking-wide">AQUORA INTELLIGENCE</span>
+            <span className="text-xs font-mono font-semibold text-[#0F172A] tracking-wide">RIVULYN INTELLIGENCE</span>
           </div>
           <span className="text-[11px] sm:text-xs font-mono text-[#64748B] hidden sm:inline">
             ZONE: WEST-AFRICA-METRO-01

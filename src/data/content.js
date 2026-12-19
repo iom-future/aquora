@@ -10,7 +10,7 @@ export const navigationLinks = [
 export const heroContent = {
   eyebrow: "INTELLIGENCE FOR THE WORLD'S MOST ESSENTIAL RESOURCE",
   headline: "Every Drop. Better Understood.",
-  subheadline: "Aquora transforms water infrastructure data into actionable intelligence, helping organizations detect potential problems, understand distribution performance and manage water systems more efficiently.",
+  subheadline: "Rivulyn transforms water infrastructure data into actionable intelligence, helping organizations detect potential problems, understand distribution performance and manage water systems more efficiently.",
   supportingText: "Smarter visibility. Better decisions. More resilient water infrastructure.",
   ctaPrimary: "Request Early Access",
   ctaSecondary: "Explore the Platform",
@@ -55,9 +55,9 @@ export const problemData = {
 };
 
 export const howItWorksData = {
-  eyebrow: "THE AQUORA PLATFORM",
+  eyebrow: "THE RIVULYN PLATFORM",
   headline: "From Disconnected Water Data to Intelligent Infrastructure Management.",
-  description: "Aquora connects relevant infrastructure information, analyzes operational patterns and presents useful insights through a centralized platform.",
+  description: "Rivulyn connects relevant infrastructure information, analyzes operational patterns and presents useful insights through a centralized platform.",
   steps: [
     {
       step: "01",
@@ -139,7 +139,7 @@ export const howItWorksData = {
 export const featuresData = {
   eyebrow: "WHAT THE PLATFORM DOES",
   headline: "A Smarter Way to Understand Water Infrastructure.",
-  description: "Aquora brings monitoring, analytics and operational intelligence together to help organizations make better decisions about their water systems.",
+  description: "Rivulyn brings monitoring, analytics and operational intelligence together to help organizations make better decisions about their water systems.",
   features: [
     {
       id: "01",
@@ -184,7 +184,7 @@ export const featuresData = {
       id: "04",
       title: "Water Quality Intelligence",
       summary: "Bring water-quality measurements and testing records into a centralized monitoring environment.",
-      disclaimer: "Aquora displays parameters supported by available instruments and testing methods. It does not claim water is safe for consumption based on incomplete measurements.",
+      disclaimer: "Rivulyn displays parameters supported by available instruments and testing methods. It does not claim water is safe for consumption based on incomplete measurements.",
       bullets: [
         "Sensor-based quality readings",
         "Water-quality testing records",
@@ -227,7 +227,7 @@ export const featuresData = {
 export const intelligenceLoopData = {
   eyebrow: "THE INTELLIGENCE LOOP",
   headline: "Every Measurement Tells Part of the Story.",
-  description: "Aquora is built around a continuous intelligence cycle that transforms infrastructure measurements into useful operational insights.",
+  description: "Rivulyn is built around a continuous intelligence cycle that transforms infrastructure measurements into useful operational insights.",
   stages: [
     {
       id: "01",
@@ -311,7 +311,7 @@ export const audienceData = {
 export const futureVisionData = {
   eyebrow: "THE LONG-TERM VISION",
   headline: "From Monitoring Water Systems to Understanding Them.",
-  description: "The long-term opportunity for Aquora is to become an intelligence layer for water infrastructure, helping organizations understand not only the current condition of their systems but also how those systems behave and change over time.",
+  description: "The long-term opportunity for Rivulyn is to become an intelligence layer for water infrastructure, helping organizations understand not only the current condition of their systems but also how those systems behave and change over time.",
   capabilities: [
     {
       id: "01",
@@ -351,7 +351,7 @@ export const futureVisionData = {
 export const trustData = {
   eyebrow: "TRUST IS PART OF THE SYSTEM",
   headline: "Infrastructure Intelligence Must Be Reliable.",
-  description: "Water infrastructure data can influence maintenance decisions, operational planning and public services. Aquora must communicate clearly what it measures, what it estimates and what still requires physical verification.",
+  description: "Water infrastructure data can influence maintenance decisions, operational planning and public services. Rivulyn must communicate clearly what it measures, what it estimates and what still requires physical verification.",
   principles: [
     {
       title: "Reliable Data Sources",
@@ -391,7 +391,7 @@ export const trustData = {
 export const pilotFormData = {
   eyebrow: "BUILDING BETTER WATER SYSTEMS TOGETHER",
   headline: "Let's Make Water Infrastructure More Intelligent.",
-  description: "Aquora is seeking partnerships with water utilities, industrial facilities and infrastructure operators interested in exploring intelligent water monitoring. Join the early access programme and help shape a platform designed around real operational challenges.",
+  description: "Rivulyn is seeking partnerships with water utilities, industrial facilities and infrastructure operators interested in exploring intelligent water monitoring. Join the early access programme and help shape a platform designed around real operational challenges.",
   organizationTypes: [
     "Water Utility / Distribution Company",
     "Industrial Facility / Manufacturing Plant",
@@ -408,33 +408,33 @@ export const pilotFormData = {
     "Large municipal network (100 - 500 km)",
     "Metropolitan infrastructure (> 500 km network)"
   ],
-  privacyNotice: "We respect infrastructure operational privacy. Aquora does not request sensitive network credentials, supervisory control overrides, or private SCADA keys. Operational discussions are conducted under mutual NDA."
+  privacyNotice: "We respect infrastructure operational privacy. Rivulyn does not request sensitive network credentials, supervisory control overrides, or private SCADA keys. Operational discussions are conducted under mutual NDA."
 };
 
 export const faqData = [
   {
-    question: "What is Aquora?",
-    answer: "Aquora is an AI-powered water infrastructure intelligence platform that helps organizations monitor water systems, identify potential problems and improve operational visibility."
+    question: "What is Rivulyn?",
+    answer: "Rivulyn is an AI-powered water infrastructure intelligence platform that helps organizations monitor water systems, identify potential problems and improve operational visibility."
   },
   {
-    question: "Can Aquora detect water leaks?",
-    answer: "Aquora is designed to analyze relevant flow, pressure and consumption information to identify unusual patterns that may indicate potential leakage. Detection capability depends on the quality, placement and availability of monitoring equipment and data."
+    question: "Can Rivulyn detect water leaks?",
+    answer: "Rivulyn is designed to analyze relevant flow, pressure and consumption information to identify unusual patterns that may indicate potential leakage. Detection capability depends on the quality, placement and availability of monitoring equipment and data."
   },
   {
-    question: "Does Aquora require IoT sensors?",
+    question: "Does Rivulyn require IoT sensors?",
     answer: "Some capabilities require connected sensors or compatible monitoring equipment. Other features can work with existing operational records, SCADA logs, and imported historical datasets."
   },
   {
-    question: "Can Aquora monitor water quality?",
-    answer: "Aquora can organize and analyze water-quality measurements from appropriate sensors and testing systems. It does not independently verify that water is safe to drink without suitable measurements and certified laboratory testing."
+    question: "Can Rivulyn monitor water quality?",
+    answer: "Rivulyn can organize and analyze water-quality measurements from appropriate sensors and testing systems. It does not independently verify that water is safe to drink without suitable measurements and certified laboratory testing."
   },
   {
-    question: "Who can use Aquora?",
+    question: "Who can use Rivulyn?",
     answer: "Water utilities, industrial facilities, property managers, water treatment operators, municipal authorities, and organizations responsible for managing water infrastructure."
   },
   {
-    question: "Does Aquora replace existing water infrastructure?",
-    answer: "No. Aquora does not build physical pipes or treatment chemical facilities. It is designed to complement existing infrastructure by providing a dedicated monitoring and intelligence layer."
+    question: "Does Rivulyn replace existing water infrastructure?",
+    answer: "No. Rivulyn does not build physical pipes or treatment chemical facilities. It is designed to complement existing infrastructure by providing a dedicated monitoring and intelligence layer."
   },
   {
     question: "Can organizations participate in a pilot programme?",
@@ -444,19 +444,19 @@ export const faqData = [
 
 export const finalCtaContent = {
   headline: "Every Drop Matters. Every Decision Counts.",
-  subheadline: "Water infrastructure deserves better visibility. Aquora is building the intelligence to help organizations understand their systems and manage them more effectively.",
-  ctaText: "Partner With Aquora",
+  subheadline: "Water infrastructure deserves better visibility. Rivulyn is building the intelligence to help organizations understand their systems and manage them more effectively.",
+  ctaText: "Partner With Rivulyn",
   supportingLine: "Building a smarter future for water infrastructure."
 };
 
 export const testimonialsData = {
   eyebrow: "INFRASTRUCTURE PERSPECTIVES",
   headline: "Trusted by Engineers, Operators, and Utility Leaders.",
-  description: "How water distribution managers and industrial operators understand their networks and optimize operational decisions with Aquora.",
+  description: "How water distribution managers and industrial operators understand their networks and optimize operational decisions with Rivulyn.",
   testimonials: [
     {
       id: "t1",
-      quote: "Before Aquora, tracing sub-surface line leaks across our distribution network took days of manual acoustic probing and guesswork. Having automated night-flow anomaly flags reduced our diagnostic turnaround from 72 hours to under 4 hours.",
+      quote: "Before Rivulyn, tracing sub-surface line leaks across our distribution network took days of manual acoustic probing and guesswork. Having automated night-flow anomaly flags reduced our diagnostic turnaround from 72 hours to under 4 hours.",
       author: "Engr. Kayode Balogun",
       role: "Director of Water Distribution & Network Operations",
       organization: "Regional Water Corporation (Lagos Metro)",
@@ -468,7 +468,7 @@ export const testimonialsData = {
     },
     {
       id: "t2",
-      quote: "Managing water supply across a 450-hectare mixed-use residential estate is high-stakes. Aquora gave us the first unified view of booster station head pressures and reservoir drawdown, eliminating midnight supply outages completely.",
+      quote: "Managing water supply across a 450-hectare mixed-use residential estate is high-stakes. Rivulyn gave us the first unified view of booster station head pressures and reservoir drawdown, eliminating midnight supply outages completely.",
       author: "Ngozi Adeleke-Peters",
       role: "Head of Infrastructure & Facilities Management",
       organization: "Lekki Peninsula Coastal Estates",
@@ -480,7 +480,7 @@ export const testimonialsData = {
     },
     {
       id: "t3",
-      quote: "In industrial processing, pump cavitation and irregular intake pressures cost millions in replacement equipment. Aquora's hydraulic telemetry flagged micro-pulsations two weeks before pump failure, preventing catastrophic downtime.",
+      quote: "In industrial processing, pump cavitation and irregular intake pressures cost millions in replacement equipment. Rivulyn's hydraulic telemetry flagged micro-pulsations two weeks before pump failure, preventing catastrophic downtime.",
       author: "Ibrahim Sanusi, FNSE",
       role: "Chief Plant Engineer",
       organization: "Agro-Allied Industrial Processing Facility (Ogun Corridor)",
@@ -492,7 +492,7 @@ export const testimonialsData = {
     },
     {
       id: "t4",
-      quote: "Water loss in municipal distribution networks isn't just an economic drain; it strains urban aquifers. Aquora's intelligence layer integrates seamlessly with our legacy SCADA infrastructure without requiring costly physical overhaul.",
+      quote: "Water loss in municipal distribution networks isn't just an economic drain; it strains urban aquifers. Rivulyn's intelligence layer integrates seamlessly with our legacy SCADA infrastructure without requiring costly physical overhaul.",
       author: "Dr. Hadiza Mohammed",
       role: "Principal Infrastructure Consultant",
       organization: "Urban Water Systems Advisory (Abuja FCT)",
@@ -583,7 +583,7 @@ export const footerContent = {
   tagline: "Every Drop. Better Understood.",
   shortDescription: "Turning water infrastructure data into actionable intelligence for more efficient, reliable and resilient water systems.",
   initialMarket: "Initial deployment focus: Nigerian water distribution networks and regional industrial infrastructure.",
-  copyright: "© 2026 Aquora. All rights reserved.",
+  copyright: "© 2026 Rivulyn. All rights reserved.",
   links: {
     platform: [
       { name: "Overview", href: "#platform" },
@@ -592,7 +592,7 @@ export const footerContent = {
       { name: "Water Quality Intelligence", href: "#capabilities" }
     ],
     company: [
-      { name: "About Aquora", href: "#about" },
+      { name: "About Rivulyn", href: "#about" },
       { name: "Our Technology", href: "#how-it-works" },
       { name: "Pilot Programme", href: "#pilot-access" },
       { name: "Contact", href: "#pilot-access" }

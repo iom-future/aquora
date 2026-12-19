@@ -146,7 +146,7 @@ export default function Navbar() {
               }, 900);
             }}
             className="group flex items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0284C7] rounded-lg flex-shrink-0"
-            aria-label="Aquora Home"
+            aria-label="Rivulyn Home"
           >
             <AquoraLogo
               className="h-6 sm:h-7"

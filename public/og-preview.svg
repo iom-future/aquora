@@ -6,10 +6,13 @@
       <stop offset="0.6" stop-color="#E0F2FE" stop-opacity="0.3"/>
       <stop offset="1" stop-color="#F8FAFC"/>
     </radialGradient>
-    <linearGradient id="og-flow" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#0D9488"/>
-      <stop offset="0.5" stop-color="#0284C7"/>
+    <linearGradient id="og-conduit" x1="8" y1="8" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0284C7"/>
       <stop offset="1" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="og-stream" x1="19" y1="22" x2="32" y2="34" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D9488"/>
+      <stop offset="1" stop-color="#0284C7"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#og-glow)"/>
@@ -28,17 +31,17 @@
     <line x1="1000" y1="0" x2="1000" y2="630"/>
   </g>
 
-  <!-- Logo Symbol -->
+  <!-- Rivulyn Logo Symbol -->
   <g transform="translate(100, 160) scale(2.2)">
-    <polygon points="22,3 38.4,12.5 38.4,31.5 22,41 5.6,31.5 5.6,12.5" stroke="#BAE6FD" stroke-width="1.5" stroke-dasharray="3 3" fill="none" opacity="0.8"/>
-    <path d="M10 22 C14 14, 22 14, 22 22 C22 30, 30 30, 34 22" stroke="url(#og-flow)" stroke-width="3.5" stroke-linecap="round"/>
-    <line x1="22" y1="6" x2="22" y2="38" stroke="#0284C7" stroke-width="2.5" stroke-linecap="round" opacity="0.9"/>
-    <circle cx="22" cy="22" r="3.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="2.4"/>
-    <circle cx="22" cy="22" r="1.6" fill="#0D9488"/>
+    <rect x="3" y="3" width="38" height="38" rx="10" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.5"/>
+    <path d="M13.5 33V11H24A6.25 6.25 0 0 1 24 23.5H13.5" stroke="url(#og-conduit)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20.5 23.5C24.8 23.5 25.8 29.5 30.5 33" stroke="url(#og-stream)" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M17.8 17.25Q19.9 15.65 22 17.25T26.2 17.25" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="20.5" cy="23.5" r="2.6" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
   </g>
 
   <!-- Typography -->
-  <text x="220" y="225" fill="#0F172A" font-family="'Manrope', sans-serif" font-size="52" font-weight="800" letter-spacing="4">AQUORA</text>
+  <text x="220" y="225" fill="#0F172A" font-family="'Manrope', sans-serif" font-size="52" font-weight="800" letter-spacing="4">RIVULYN</text>
   <text x="225" y="255" fill="#0284C7" font-family="'Inter', monospace" font-size="16" font-weight="600" letter-spacing="3">WATER INFRASTRUCTURE INTELLIGENCE</text>
 
   <text x="100" y="370" fill="#0F172A" font-family="'Manrope', sans-serif" font-size="56" font-weight="800" letter-spacing="-1">Every Drop. Better Understood.</text>

@@ -50,7 +50,7 @@ export default function Hero() {
     <section
       ref={heroRef}
       className="relative w-full max-w-full min-h-screen pt-28 pb-16 sm:pt-36 sm:pb-24 overflow-hidden bg-gradient-to-b from-[#0284C7] via-[#BAE6FD]/30 to-[#F8FAFC] flex flex-col justify-center"
-      aria-label="Aquora Platform Introduction"
+      aria-label="Rivulyn Platform Introduction"
     >
       {/* Cinematic Ambient Atmosphere: Depth radial glows & technical grid */}
       <div className="absolute inset-0 tech-grid opacity-25 pointer-events-none" />
