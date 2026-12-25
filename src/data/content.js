@@ -512,11 +512,11 @@ export const teamData = {
   members: [
     {
       id: "babatunde",
-      name: "Dr. Babatunde Adeleke",
+      name: "Dr. Adakwu Emmanuel",
       role: "Co-Founder & Chief Executive Officer",
       bio: "18+ years in hydraulic engineering and urban water networks. Former Senior Advisor on municipal water distribution and water-loss reduction across West Africa.",
       image: `${import.meta.env.BASE_URL}team/babatunde-adeleke.jpg`,
-      initials: "BA",
+      initials: "AE",
       credentials: "PhD Hydraulic Eng, FNSE",
       linkedin: "https://linkedin.com",
       focus: "Water Network Systems & Utility Strategy"
